@@ -5,6 +5,6 @@ The repo contains:
 - Folder "Data", with data used for the training
 - Jupiter Notebooks "Model_selection.ipynb" and "Validation+change_detection.ipynb" used, respectively, for model selection and the validation
 - Folder "Images_output", with the produced images
-- Folder "RGB_from_GEE", with products downloaded from GEE. Link of GEE link for RGB images used: https://code.earthengine.google.com/c7c607b357f2e0465f3d3cc186215273
+- Folder "RGB_from_GEE", with products downloaded from GEE. Link of GEE link for RGB images used: https://code.earthengine.google.com/ca73a9883b51cbcb72a10288ebbd18f3
 - Files "rf_final.pkl" and "mlp_final.pkl", containing models generated 
 
